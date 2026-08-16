@@ -34,7 +34,7 @@ A modern and responsive **Personal Portfolio Website** built using **HTML, CSS**
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/lakshmipadala68-cloud/CodeAlpha_Portfolio.git
+git clone https://github.com/lakshmipadala68-cloud/Portfolio.git
 ```
 
 2. Open the project folder.
